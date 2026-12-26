@@ -100,3 +100,8 @@ test-*.js             node 测试脚本
 
 - `localStorage: mahjong-settings`：牌桌缩放 / AI 难度 / 音效开关与音量
 - `localStorage: mahjong-meta`：段位分 / 战绩 / 成就
+
+## License
+
+本仓库原创代码采用 [MITNC-1.1](LICENSE)（`LicenseRef-MITNC-1.1`，MIT + No Capture License，Source-Available，非 OSI 开源）© 2026 Tianshan (tianshan233)。
+第三方依赖（如 `js/three.min.js`，Three.js r128）保留其原始 **MIT License**。
